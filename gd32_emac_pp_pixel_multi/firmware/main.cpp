@@ -38,7 +38,7 @@
 #include "pixeltestpattern.h"
 #include "json/pixeldmxparams.h"
 #include "pixeldmxmulti.h"
-#if defined(NODE_RDMNET_LLRP_ONLY)
+#ifdef NODE_RDMNET_LLRP_ONLY
 #include "rdmnetdevice.h"
 #endif // NODE_RDMNET_LLRP_ONLY
 #include "remoteconfig.h"
@@ -87,7 +87,7 @@ int main() // NOLINT
     pp.SetOutput(&pixeldmx_multi);
     pp.Print();
 
-#if defined(NODE_RDMNET_LLRP_ONLY)
+#ifdef NODE_RDMNET_LLRP_ONLY
     RdmNetDevice llrp_only_device;
     llrp_only_device.Print();
 #endif // NODE_RDMNET_LLRP_ONLY

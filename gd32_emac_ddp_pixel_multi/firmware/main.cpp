@@ -39,7 +39,7 @@
 #include "json/pixeldmxparams.h"
 #include "pixeldmxmulti.h"
 #include "firmware/pixeldmx/show.h"
-#if defined(NODE_RDMNET_LLRP_ONLY)
+#ifdef NODE_RDMNET_LLRP_ONLY
 #include "rdmnetdevice.h"
 #endif // NODE_RDMNET_LLRP_ONLY
 #include "remoteconfig.h"
@@ -86,7 +86,7 @@ int main() // NOLINT
     ddpdisplay.SetOutput(&pixeldmx_multi);
     ddpdisplay.Print();
 
-#if defined(NODE_RDMNET_LLRP_ONLY)
+#ifdef NODE_RDMNET_LLRP_ONLY
     RdmNetDevice llrp_only_device;
     llrp_only_device.Print();
 #endif // NODE_RDMNET_LLRP_ONLY

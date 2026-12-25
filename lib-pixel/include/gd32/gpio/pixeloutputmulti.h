@@ -23,15 +23,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef GD32_GPIO_PIXELOUTPUTMULTI_H_
-#define GD32_GPIO_PIXELOUTPUTMULTI_H_
-
-#ifdef DEBUG_PIXEL
-#ifdef NDEBUG
-#undef NDEBUG
-#define _NDEBUG
-#endif // NDEBUG
-#endif // DEBUG_PIXEL
+#ifndef LIB_PIXEL_INCLUDE_GD32_GPIO_PIXELOUTPUTMULTI_H_
+#define LIB_PIXEL_INCLUDE_GD32_GPIO_PIXELOUTPUTMULTI_H_
 
 #pragma GCC push_options
 #pragma GCC optimize("O3")
@@ -236,9 +229,5 @@ private:
 };
 
 #pragma GCC pop_options
-#ifdef _NDEBUG
-#undef _NDEBUG
-#define NDEBUG
-#endif // _NDEBUG
 
-#endif // GD32_GPIO_PIXELOUTPUTMULTI_H_
+#endif // LIB_PIXEL_INCLUDE_GD32_GPIO_PIXELOUTPUTMULTI_H_

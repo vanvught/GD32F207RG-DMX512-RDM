@@ -23,8 +23,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef DDPDISPLAY_H_
-#define DDPDISPLAY_H_
+#ifndef LIB_DDP_INCLUDE_DDPDISPLAY_H_
+#define LIB_DDP_INCLUDE_DDPDISPLAY_H_
 
 #include <cstdint>
 #include <algorithm>
@@ -116,4 +116,4 @@ class DdpDisplay {
     static inline DdpDisplay* s_this;
 };
 
-#endif // DDPDISPLAY_H_
+#endif // LIB_DDP_INCLUDE_DDPDISPLAY_H_

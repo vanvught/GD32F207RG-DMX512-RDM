@@ -22,8 +22,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef PIXELDMXMULTI_H_
-#define PIXELDMXMULTI_H_
+#ifndef LIB_PIXELDMX_INCLUDE_PIXELDMXMULTI_H_
+#define LIB_PIXELDMX_INCLUDE_PIXELDMXMULTI_H_
 
 #pragma GCC push_options
 #pragma GCC optimize("O3")
@@ -42,8 +42,7 @@
 #endif // PIXELDMXSTARTSTOP_GPIO
 #ifdef NODE_RDMNET_LLRP_ONLY
 #include "rdm_slotinfo.h"
-#endif
-#include "firmware/debug/debug_debug.h"
+#endif // NODE_RDMNET_LLRP_ONLY
 
 namespace pixeldmxmulti {
 #ifndef CONFIG_DMXNODE_PIXEL_MAX_PORTS
@@ -223,7 +222,7 @@ class PixelDmxMulti final : public PixelDmxConfiguration {
         slot_info.category = rdm::slotinfo::SlotDefinition::kSdIntensity;
         return true;
     }
-#endif
+#endif // NODE_RDMNET_LLRP_ONLY
 
     static PixelDmxMulti& Get() {
         assert(s_this != nullptr); // Ensure that s_this is valid
@@ -349,4 +348,4 @@ class PixelDmxMulti final : public PixelDmxConfiguration {
 };
 
 #pragma GCC pop_options
-#endif // PIXELDMXMULTI_H_
+#endif // LIB_PIXELDMX_INCLUDE_PIXELDMXMULTI_H_

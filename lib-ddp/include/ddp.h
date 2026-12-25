@@ -24,8 +24,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef DDP_H_
-#define DDP_H_
+#ifndef LIB_DDP_INCLUDE_DDP_H_
+#define LIB_DDP_INCLUDE_DDP_H_
 
 #include <cstdint>
 
@@ -74,4 +74,4 @@ inline constexpr uint8_t ALLDEVICES = 255;
 inline constexpr uint16_t kUdpPort = 4048;
 } // namespace ddp
 
-#endif // DDP_H_
+#endif // LIB_DDP_INCLUDE_DDP_H_

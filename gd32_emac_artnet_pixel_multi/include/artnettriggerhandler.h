@@ -113,4 +113,4 @@ private:
 	static inline ArtNetTriggerHandler *s_this;
 };
 
-#endif /* ARTNETTRIGGERHANDLER_H_ */
+#endif // ARTNETTRIGGERHANDLER_H_

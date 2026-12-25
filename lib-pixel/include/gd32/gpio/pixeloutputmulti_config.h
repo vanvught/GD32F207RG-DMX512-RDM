@@ -23,8 +23,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef GD32_GPIO_PIXELOUTPUTMULTI_CONFIG_H_
-#define GD32_GPIO_PIXELOUTPUTMULTI_CONFIG_H_
+#ifndef LIB_PIXEL_INCLUDE_GD32_GPIO_PIXELOUTPUTMULTI_CONFIG_H_
+#define LIB_PIXEL_INCLUDE_GD32_GPIO_PIXELOUTPUTMULTI_CONFIG_H_
 
 #ifdef BOARD_GD32F207RG
 #include "board_gd32f207rg.h"
@@ -50,4 +50,4 @@ static constexpr auto kPortCount = __builtin_popcount(GPIO_PINx);
 static_assert(kPortCount <= 16, "Too many ports");
 } // namespace pixel
 
-#endif // GD32_GPIO_PIXELOUTPUTMULTI_CONFIG_H_
+#endif // LIB_PIXEL_INCLUDE_GD32_GPIO_PIXELOUTPUTMULTI_CONFIG_H_

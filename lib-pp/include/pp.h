@@ -34,8 +34,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef PP_H_
-#define PP_H_
+#ifndef LIB_PP_INCLUDE_PP_H_
+#define LIB_PP_INCLUDE_PP_H_
 
 #include <cstdint>
 
@@ -221,4 +221,4 @@ class PixelPusher {
 
 #undef PACKED
 
-#endif // PP_H_
+#endif // LIB_PP_INCLUDE_PP_H_

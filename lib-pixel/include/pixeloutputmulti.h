@@ -22,8 +22,8 @@
  * THE SOFTWARE.
  */
 
-#ifndef PIXELOUTPUTMULTI_H_
-#define PIXELOUTPUTMULTI_H_
+#ifndef LIB_PIXEL_INCLUDE_PIXELOUTPUTMULTI_H_
+#define LIB_PIXEL_INCLUDE_PIXELOUTPUTMULTI_H_
 
 #ifdef H3
 #include "h3/pixeloutputmulti.h"
@@ -35,4 +35,4 @@
 
 using PixelOutputType = PixelOutputMulti;
 
-#endif // PIXELOUTPUTMULTI_H_
+#endif // LIB_PIXEL_INCLUDE_PIXELOUTPUTMULTI_H_
