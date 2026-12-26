@@ -289,7 +289,7 @@ class PixelDmxMulti final : public PixelDmxConfiguration {
                     } break;
                     default:
                         assert(0);
-                        __builtin_unreachable();
+                        std::unreachable();
                         break;
                 }
             };
