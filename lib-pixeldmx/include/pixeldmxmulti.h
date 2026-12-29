@@ -203,7 +203,7 @@ class PixelDmxMulti final : public PixelDmxConfiguration {
         output_type_.FullOn();
     }
 
-    void Print() { PixelDmxConfiguration::Get().Print(); }
+    void Print() { PixelDmxConfiguration::Instance().Print(); }
 
     // Art-Net PollReply
     uint32_t GetUserData() { return output_type_.GetUserData(); }

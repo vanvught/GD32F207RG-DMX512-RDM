@@ -31,6 +31,7 @@
 #pragma GCC optimize("no-tree-loop-distribute-patterns")
 
 #include <cstdint>
+#include <cassert>
 
 #include "pixeltype.h"
 #include "gd32/gpio/pixeloutputmulti_config.h" // IWYU pragma: keep
@@ -208,24 +209,27 @@ class PixelOutputMulti {
 
     uint32_t GetUserData();
 
-    static PixelOutputMulti* Get() { return s_this; }
+    static PixelOutputMulti& Instance() {
+        assert(s_this != nullptr);
+        return *s_this;
+    }
 
-private:
-	void Setup(uint8_t low_code, uint8_t high_code);
-	void Setup(uint32_t frequency);
+   private:
+    void Setup(uint8_t low_code, uint8_t high_code);
+    void Setup(uint32_t frequency);
 
-	uint32_t buffer_size_{0};
+    uint32_t buffer_size_{0};
 
-	static constexpr uint32_t kPixelBufferSize = 2U * 1024U * 16U;
-	static constexpr uint32_t kPixelDmaOffset = kPixelBufferSize / 2U;
-	static constexpr uint32_t kMaxApA102 = ((kPixelBufferSize / 8U) - 8U) / 4U;
+    static constexpr uint32_t kPixelBufferSize = 2U * 1024U * 16U;
+    static constexpr uint32_t kPixelDmaOffset = kPixelBufferSize / 2U;
+    static constexpr uint32_t kMaxApA102 = ((kPixelBufferSize / 8U) - 8U) / 4U;
 
-	static uint16_t s_pixel_buffer[kPixelBufferSize];
+    static uint16_t s_pixel_buffer[kPixelBufferSize];
 
-	static inline auto *s_pixel_buffer_data = reinterpret_cast<uint16_t *>(s_pixel_buffer);
-	static inline auto *s_pixel_buffer_dma = (s_pixel_buffer + (kPixelBufferSize / 2));
+    static inline auto* s_pixel_buffer_data = reinterpret_cast<uint16_t*>(s_pixel_buffer);
+    static inline auto* s_pixel_buffer_dma = (s_pixel_buffer + (kPixelBufferSize / 2));
 
-	static PixelOutputMulti *s_this;
+    static PixelOutputMulti* s_this;
 };
 
 #pragma GCC pop_options
